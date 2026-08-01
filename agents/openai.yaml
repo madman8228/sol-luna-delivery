@@ -1,0 +1,7 @@
+interface:
+  display_name: "Sol 规划 → Luna 执行"
+  short_description: "先由 Sol 规划并落盘，再切换 Luna 按验收标准执行"
+  default_prompt: "Use $sol-luna-delivery to plan this task with Sol, save the handoff, and then execute it with Luna."
+
+policy:
+  allow_implicit_invocation: true
